@@ -1,0 +1,16 @@
+---------------------------------------------
+         STUDENT PROFILE SYSTEM
+---------------------------------------------
+Name:                           hiral
+Roll no:                        2501227004
+Course:                         BCA (Cyber Security)
+University:                     Kr Mangalam
+City:                           Delhi
+Age:                            19
+Hobby:                          Dance
+---------------------------------------------
+Welcome to Python Programming!
+
+using Arithematic Operator : (x + y) x = 20 and y = 50 => 70Using Assignment Operator : (x-=y) => -30Using comparison operator : (x > y) x = 20 and y = 50 => Falseusing logical Operator : (x and y) x = 20 and y = 50 => 50Using Identity Operator : (is) x = 20 and y = 50 => False using membership operator : (str2 in str1) str1 = Hello and str2 = World => FalsePerforming string concatenation => string1 + string = HelloWorld applying f-string => string1 = Hello and string2 = World
+ Hello 
+ WorldApplying replace method : string = Hello to World
